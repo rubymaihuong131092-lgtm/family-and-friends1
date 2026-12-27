@@ -1,0 +1,6 @@
+{
+  "name": "Family & Friends 1",
+  "description": "Ứng dụng luyện tập tiếng Anh tương tác theo giáo trình Family and Friends 1 (2nd Edition) dành cho học sinh tiểu học: từ vựng, nghe chọn, ghép cặp, ngữ âm và xây câu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

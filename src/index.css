@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-display: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    background-color: #fff7ed;
+    color: #1c1917;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+@keyframes shakeRed {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+.animate-shake-red {
+  animation: shakeRed 0.4s ease-in-out;
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.25);
+}
+
+@keyframes smokePuff {
+  0% {
+    opacity: 0.9;
+    transform: translate(0, 0) scale(0.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-38px, -54px) scale(1.8);
+  }
+}
+
+.animate-smoke-1 {
+  animation: smokePuff 1.3s ease-out infinite;
+}
+
+.animate-smoke-2 {
+  animation: smokePuff 1.3s ease-out 0.35s infinite;
+}
+
+.animate-smoke-3 {
+  animation: smokePuff 1.3s ease-out 0.7s infinite;
+}
+
+@keyframes trainChug {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}
+
+.animate-train-chug {
+  animation: trainChug 0.45s ease-in-out 4;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-pop-in {
+  animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #skg-printable-report,
+  #skg-printable-report * {
+    visibility: visible !important;
+  }
+  #skg-printable-report {
+    position: fixed !important;
+    inset: 0 !important;
+    background: #ffffff !important;
+    padding: 24px !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
